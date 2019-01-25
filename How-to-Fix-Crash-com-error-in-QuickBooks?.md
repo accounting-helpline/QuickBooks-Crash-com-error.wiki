@@ -1,5 +1,4 @@
-**QuickBooks software** is one of the best efficient software which is used in USA, UK and many other countries. With the help of QB software, you can manage Small-Medium size Business. But most of the QB users struggling with **crash com error**, in this article we will discuss, How to fix crash com error? 
-There are certain ways to fix this problem but we mentioned few simple steps which are helpful to fix crash com error in QuickBooks.This error occurs mainly** incomplete or improper installation** of QB. In this article, you will get a few solutions you can apply these solutions step by steps.
+**QuickBooks software** is one of the best efficient software which is used in USA, UK and many other countries. With the help of QB software, you can manage Small-Medium size Business. But most of the QB users struggling with [QuickBooks crash com error](http://blog.accountinghelpline.com/quickbook/quickbooks-desktop-issues/are-you-struggling-with-crash-com-error-in-quickbooks/), in this article we will discuss, How to fix crash com error? There are certain ways to fix this problem but we mentioned few simple steps which are helpful to fix crash com error in QuickBooks.This error occurs mainly** incomplete or improper installation** of QB. In this article, you will get a few solutions you can apply these solutions step by steps.
 
 ## Step By Steps Guide to Fix Crash com Error 
 
@@ -19,6 +18,6 @@ You can fix this problem by creating a new profile in your outlook account.
 If you are still facing error issue then you need to run QB compatibility mode 
 
 ### Solution 6: Repair Office and run Windows Update
-Crash com error still exists and you will not able to fix it then you need to repair office for more information you need to visit the official website of Microsoft. Also, You can run windows update in case you are not the expert to run Windows Update then you need to call an IT expert.
+Crash com error still exists and you will not able to fix it then you need to repair office for more information you need to visit the official website of Microsoft. Also, You can run windows update in case you are not the expert to run Windows Speaking then you need to call an IT expert.
 
 if the above solution will not helpful to you or error still persists then we suggest speak to **QuickBooks expert** which going to help you to **fix this error**.
